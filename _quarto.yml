@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+
+execute:
+  freeze: auto
+
+website:
+  title: "Notes"
+  site-url: https://blog.targeting.ai
+  description: "Essays on the methods behind the targeting.ai apps."
+  open-graph: true
+  twitter-card:
+    site: "@nnfuzzy"
+  navbar:
+    title: "targeting.ai / notes"
+    left:
+      - href: index.qmd
+        text: posts
+      - href: about.qmd
+        text: about
+    right:
+      - icon: rss
+        href: index.xml
+  page-footer:
+    left: "Copyright 2026, Christian Schulz"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, brand, custom.scss]
+      dark: [darkly, brand, custom-dark.scss]
+    highlight-style:
+      light: github
+      dark: github-dark
+    code-copy: true
+    toc: false
+    html-math-method: plain

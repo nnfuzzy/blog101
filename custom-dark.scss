@@ -1,0 +1,72 @@
+/*-- scss:defaults --*/
+// The darkly Bootswatch theme unconditionally @imports a Google Fonts URL
+// for its default typeface via $web-font-path (set with !default inside
+// darkly's own scss:rules block, right next to the @import). _brand.yml's
+// self-hosted fonts do not clear that variable, so without this override the
+// built site still makes an external request to fonts.googleapis.com. Sass
+// treats a variable set to `null` as still eligible for a later `!default`
+// reassignment (null counts as "unset" for that purpose), so `null` here
+// would NOT survive past darkly's own `!default` line — `false` is required:
+// it is falsy for the `@if $web-font-path { @import ... }` check but is not
+// null, so `!default` leaves it alone. Verified against Quarto 1.8.27 + darkly.
+$web-font-path: false;
+$navbar-bg: #1a1917;
+$navbar-fg: #ede9e2;
+$body-color: #ded9d1;
+$font-family-base: "Source Serif 4", Georgia, serif;
+$font-size-root: 19px;
+$font-size-base: 1rem;
+$link-color: #f0a76a;
+
+/*-- scss:rules --*/
+main.content {
+  max-width: 68ch;
+}
+
+.navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.navbar-title {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  font-family: Inter, sans-serif;
+}
+
+.quarto-title-banner {
+  background: none;
+  color: inherit;
+}
+
+.quarto-listing-category .category,
+.quarto-category,
+div.quarto-post .listing-categories .listing-category,
+.listing-category {
+  background: #3a2313;
+  color: #f0a76a;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-size: 0.72rem;
+}
+
+.quarto-title-meta,
+.listing-date,
+.quarto-categories {
+  font-family: Inter, sans-serif;
+  font-size: 0.75rem;
+  color: #9a938a;
+}
+
+.listing-title {
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+figcaption,
+.figure-caption {
+  font-family: Inter, sans-serif;
+  font-size: 0.72rem;
+  color: #9a938a;
+  font-style: italic;
+}

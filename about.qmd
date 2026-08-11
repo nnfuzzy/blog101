@@ -1,0 +1,14 @@
+---
+title: "About"
+---
+
+Notes on the methods behind the apps at [targeting.ai](https://targeting.ai) —
+fuzzy-set analysis, railway-oriented pipelines, and what it actually costs to
+run fifteen of them on one Kubernetes node.
+
+Every post here is a rendered Quarto document. Where a post shows numbers, the
+code that produced them ran at publish time and its output is frozen into the
+page — so the figures stay pinned to the date on the post, not to whenever you
+happen to read it.
+
+Written by Christian Schulz.

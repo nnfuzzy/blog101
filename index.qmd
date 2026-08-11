@@ -1,0 +1,10 @@
+---
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  fields: [title, description, date, reading-time, categories]
+  categories: true
+  feed: true
+page-layout: full
+---

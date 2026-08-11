@@ -1,0 +1,18 @@
+[project]
+name = "blog101"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "funcy>=2.0",
+    "httpx>=0.28.1",
+    "returns>=0.28.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.0",
+    "pytest>=8.0",
+    "pyyaml>=6.0.3",
+]

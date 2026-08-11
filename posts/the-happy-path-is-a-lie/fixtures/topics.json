@@ -1,0 +1,5 @@
+{"topic_list": {"topics": [
+  {"id": 1, "title": "Retry storms in a queue worker", "posts_count": 12, "views": 3400, "like_count": 41, "created_at": "2026-06-02T09:14:00Z"},
+  {"id": 2, "title": "Why our nightly ETL lies about success", "posts_count": 8, "views": 5100, "like_count": 88, "created_at": "2026-06-11T17:02:00Z"},
+  {"id": 3, "title": "Typed errors beat stack traces", "posts_count": 3, "views": 900, "like_count": 12, "created_at": "2026-07-01T08:00:00Z"}
+]}}
